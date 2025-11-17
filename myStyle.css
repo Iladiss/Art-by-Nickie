@@ -1,0 +1,34 @@
+#myID{
+    background-color: rgb(252, 198, 207);
+}
+
+.h1{
+    text-align: center;
+    color: black
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(252, 198, 207);
+    color: black;
+
+    display: flex;
+    justify-content: center;  /* όλα στο κέντρο */
+    align-items: center;
+    gap: 40px;                /* απόσταση ανάμεσα στα δύο */
+    padding: 10px;
+}
+
+.footer a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    opacity: 0.8;
+}
+
